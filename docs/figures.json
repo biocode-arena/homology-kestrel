@@ -1,0 +1,27 @@
+{
+  "flow_has_accent_key": true,
+  "flow_stage_count": 13,
+  "flow_stage_titles": [
+    "Encode and score queries",
+    "Correct local score bias",
+    "Fit Gumbel statistics",
+    "Sample spaced words",
+    "Index word neighbours",
+    "Scan targets for seed pairs",
+    "Extend ungapped hits",
+    "Align and adjust scores",
+    "Build profiles from hits",
+    "Continue changed queries",
+    "Merge retained pass hits",
+    "Adjust reciprocal hits",
+    "Rank and write hits"
+  ],
+  "tool": "Kestrel",
+  "category": "homology",
+  "ontology_task": "homology",
+  "feed_date": "2026-11-13",
+  "ontology_row_count": 32,
+  "tool_method_count": 14,
+  "ontology_outside_count": 4,
+  "ontology_alt": "Kestrel ranks 3 of 27 in homology (Combined 27.1, SOTA baseline 21.9). It uses 14 ontology methods; 4 are outside the reference library (4 published in field)."
+}
